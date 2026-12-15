@@ -1,0 +1,50 @@
+/**
+ * Product Info Reviews: storefront styles.
+ * To override, add a product_info_reviews.css to your template's css/ directory; it loads after this one.
+ *
+ * @copyright Copyright 2026 chrisholloway5
+ * @license http://www.zen-cart.com/license/2_0.txt GNU Public License V2.0
+ */
+#productDetailsList li:has(> .productInfoReviews) {
+    list-style: none;
+}
+.productInfoReviews {
+    margin: 1em 0;
+    padding-top: 0.5em;
+    border-top: 1px solid #ddd;
+}
+.productInfoReviews .productInfoReviewsHeading {
+    margin: 0 0 0.25em;
+    font-size: 1.3em;
+}
+.productInfoReviews .productInfoReviewsAverage {
+    margin: 0 0 0.75em;
+    font-weight: bold;
+}
+.productInfoReviews .productInfoReviewsItem {
+    margin: 0 0 1em;
+    padding-bottom: 0.75em;
+    border-bottom: 1px solid #eee;
+}
+.productInfoReviews .productInfoReviewsTitle {
+    margin: 0.25em 0;
+    font-size: 1.1em;
+}
+.productInfoReviews .productInfoReviewsMeta {
+    margin: 0.25em 0;
+    font-size: 0.9em;
+    color: #666;
+}
+.productInfoReviews .productInfoReviewsText,
+.productInfoReviews .productInfoReviewsReadMore {
+    margin: 0.25em 0;
+    overflow-wrap: anywhere;
+}
+.productInfoReviews .productInfoReviewsLinks a {
+    display: inline-block;
+    margin-right: 1em;
+}
+.productInfoReviews .productInfoReviewsStars {
+    color: #e5a500;
+    letter-spacing: 0.1em;
+}
